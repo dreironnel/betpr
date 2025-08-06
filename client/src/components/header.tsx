@@ -27,72 +27,76 @@ export default function Header() {
   }, []);
 
   return (
-    <header className="premium-header">
-      <div className="premium-container">
-        {/* Left Section - User Info */}
-        <div className="header-left">
-          <div className="user-info">
-            <i className="fas fa-user-circle text-premium-coral"></i>
-            <span>HI, JOHN DOE</span>
-          </div>
-          <div className="user-email">
-            <i className="fas fa-envelope text-premium-coral"></i>
-            <span>PREDION@MAIL.CO</span>
-          </div>
-          <div className="language-selector">
-            <i className="fas fa-globe text-premium-coral"></i>
-            <span>ENG</span>
-          </div>
-        </div>
-
-        {/* Center Section - Logo */}
-        <div className="header-center">
-          <div className="premium-logo">
-            <div className="logo-icon">
-              <i className="fas fa-gem"></i>
+    <header className="peredion-header">
+      <div className="container mx-auto px-4">
+        <div className="header-content">
+          {/* Left Section - User Info */}
+          <div className="header-left">
+            <div className="user-item">
+              <i className="fas fa-user-circle"></i>
+              <span>HI, JOHN DOE</span>
             </div>
-            <span className="logo-text">PREMIUM</span>
-          </div>
-        </div>
-
-        {/* Navigation Menu */}
-        <nav className="main-navigation">
-          <a href="#" className="nav-link active">
-            <span>HOME</span>
-            <i className="fas fa-chevron-down"></i>
-          </a>
-          <a href="#" className="nav-link">ABOUT US</a>
-          <a href="#" className="nav-link">
-            <span>ALL BETS</span>
-            <i className="fas fa-chevron-down"></i>
-          </a>
-          <a href="#" className="nav-link">CONTACT US</a>
-          <a href="#" className="nav-link">
-            <span>PAGES</span>
-            <i className="fas fa-chevron-down"></i>
-          </a>
-          <a href="#" className="nav-link">FAQ</a>
-          <a href="#" className="nav-link">
-            <span>DASHBOARD</span>
-            <i className="fas fa-chevron-down"></i>
-          </a>
-        </nav>
-
-        {/* Right Section - Date, Time & Dark Mode */}
-        <div className="header-right">
-          <div className="datetime-info">
-            <div className="date-section">
-              <i className="fas fa-calendar text-premium-coral"></i>
-              <span>{currentDate}</span>
+            <div className="user-item">
+              <i className="fas fa-envelope"></i>
+              <span>PREDION@MAIL.CO</span>
             </div>
-            <div className="time-section">
-              <i className="fas fa-clock text-premium-coral"></i>
-              <span>{currentTime}</span>
+            <div className="user-item">
+              <i className="fas fa-globe"></i>
+              <span>ENG</span>
             </div>
           </div>
-          <Button className="dark-mode-btn">
-            DARK MODE
-          </Button>
+
+          {/* Center Section - Logo */}
+          <div className="header-center">
+            <div className="logo-container">
+              <div className="logo-shape">
+                <div className="logo-gem">
+                  <i className="fas fa-gem"></i>
+                </div>
+              </div>
+              <span className="logo-text">PREMIUM</span>
+            </div>
+          </div>
+
+          {/* Navigation Menu */}
+          <nav className="header-nav">
+            <a href="#" className="nav-item active">
+              <span>HOME</span>
+              <i className="fas fa-chevron-down"></i>
+            </a>
+            <a href="#" className="nav-item">ABOUT US</a>
+            <a href="#" className="nav-item">
+              <span>ALL BETS</span>
+              <i className="fas fa-chevron-down"></i>
+            </a>
+            <a href="#" className="nav-item">CONTACT US</a>
+            <a href="#" className="nav-item">
+              <span>PAGES</span>
+              <i className="fas fa-chevron-down"></i>
+            </a>
+            <a href="#" className="nav-item">FAQ</a>
+            <a href="#" className="nav-item">
+              <span>DASHBOARD</span>
+              <i className="fas fa-chevron-down"></i>
+            </a>
+          </nav>
+
+          {/* Right Section - Date, Time & Dark Mode */}
+          <div className="header-right">
+            <div className="datetime-section">
+              <div className="date-item">
+                <i className="fas fa-calendar"></i>
+                <span>{currentDate}</span>
+              </div>
+              <div className="time-item">
+                <i className="fas fa-clock"></i>
+                <span>{currentTime}</span>
+              </div>
+            </div>
+            <button className="dark-mode-toggle">
+              DARK MODE
+            </button>
+          </div>
         </div>
       </div>
     </header>
