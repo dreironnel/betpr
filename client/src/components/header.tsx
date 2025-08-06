@@ -1,48 +1,98 @@
 import { Button } from "@/components/ui/button";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export default function Header() {
-  const [balance] = useState(1000.00);
+  const [currentTime, setCurrentTime] = useState("");
+  const [currentDate, setCurrentDate] = useState("");
+
+  useEffect(() => {
+    const updateDateTime = () => {
+      const now = new Date();
+      setCurrentTime(now.toLocaleTimeString('en-US', { 
+        hour12: false, 
+        hour: '2-digit', 
+        minute: '2-digit', 
+        second: '2-digit' 
+      }));
+      setCurrentDate(now.toLocaleDateString('en-GB', { 
+        day: 'numeric', 
+        month: 'short', 
+        year: 'numeric' 
+      }).toUpperCase());
+    };
+
+    updateDateTime();
+    const interval = setInterval(updateDateTime, 1000);
+    return () => clearInterval(interval);
+  }, []);
 
   return (
-    <header className="bg-white shadow-sm border-b sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo and Navigation */}
-          <div className="flex items-center">
-            <div className="flex-shrink-0">
-              <h1 className="text-2xl font-bold text-msport-green">MSport</h1>
-              <p className="text-xs text-gray-500">MORE THAN SPORT</p>
-            </div>
-            
-            {/* Desktop Navigation */}
-            <nav className="hidden md:ml-8 md:flex space-x-8">
-              <a href="#" className="text-msport-green font-medium hover:text-msport-dark-green transition-colors">Sports</a>
-              <a href="#" className="text-gray-700 hover:text-msport-green transition-colors">Live</a>
-              <a href="#" className="text-gray-700 hover:text-msport-green transition-colors">Casino</a>
-              <a href="#" className="text-gray-700 hover:text-msport-green transition-colors">Virtual</a>
-              <a href="#" className="text-gray-700 hover:text-msport-green transition-colors">Promotions</a>
-            </nav>
+    <header className="premium-header">
+      <div className="premium-container">
+        {/* Left Section - User Info */}
+        <div className="header-left">
+          <div className="user-info">
+            <i className="fas fa-user-circle text-premium-coral"></i>
+            <span>HI, JOHN DOE</span>
           </div>
+          <div className="user-email">
+            <i className="fas fa-envelope text-premium-coral"></i>
+            <span>PREDION@MAIL.CO</span>
+          </div>
+          <div className="language-selector">
+            <i className="fas fa-globe text-premium-coral"></i>
+            <span>ENG</span>
+          </div>
+        </div>
 
-          {/* User Actions */}
-          <div className="flex items-center space-x-4">
-            <div className="hidden md:flex items-center space-x-2 bg-gray-100 px-3 py-2 rounded-lg">
-              <span className="text-sm font-medium">NGN</span>
-              <span className="text-lg font-bold text-msport-green">{balance.toFixed(2)}</span>
+        {/* Center Section - Logo */}
+        <div className="header-center">
+          <div className="premium-logo">
+            <div className="logo-icon">
+              <i className="fas fa-gem"></i>
             </div>
-            <Button className="bg-msport-green text-white px-4 py-2 rounded-lg hover:bg-msport-dark-green transition-colors font-medium">
-              Login
-            </Button>
-            <Button className="bg-msport-orange text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors font-medium">
-              Register
-            </Button>
-            
-            {/* Mobile menu button */}
-            <button className="md:hidden p-2">
-              <i className="fas fa-bars"></i>
-            </button>
+            <span className="logo-text">PREMIUM</span>
           </div>
+        </div>
+
+        {/* Navigation Menu */}
+        <nav className="main-navigation">
+          <a href="#" className="nav-link active">
+            <span>HOME</span>
+            <i className="fas fa-chevron-down"></i>
+          </a>
+          <a href="#" className="nav-link">ABOUT US</a>
+          <a href="#" className="nav-link">
+            <span>ALL BETS</span>
+            <i className="fas fa-chevron-down"></i>
+          </a>
+          <a href="#" className="nav-link">CONTACT US</a>
+          <a href="#" className="nav-link">
+            <span>PAGES</span>
+            <i className="fas fa-chevron-down"></i>
+          </a>
+          <a href="#" className="nav-link">FAQ</a>
+          <a href="#" className="nav-link">
+            <span>DASHBOARD</span>
+            <i className="fas fa-chevron-down"></i>
+          </a>
+        </nav>
+
+        {/* Right Section - Date, Time & Dark Mode */}
+        <div className="header-right">
+          <div className="datetime-info">
+            <div className="date-section">
+              <i className="fas fa-calendar text-premium-coral"></i>
+              <span>{currentDate}</span>
+            </div>
+            <div className="time-section">
+              <i className="fas fa-clock text-premium-coral"></i>
+              <span>{currentTime}</span>
+            </div>
+          </div>
+          <Button className="dark-mode-btn">
+            DARK MODE
+          </Button>
         </div>
       </div>
     </header>
