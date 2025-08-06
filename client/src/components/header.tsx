@@ -48,11 +48,13 @@ export default function Header() {
 
           {/* Center Section - Logo */}
           <div className="header-logo">
-            <div className="logo-wrapper">
-              <div className="logo-diamond">
-                <i className="fas fa-gem"></i>
+            <div className="premium-banner">
+              <div className="banner-content">
+                <div className="logo-icon">
+                  <i className="fas fa-gem"></i>
+                </div>
+                <span className="brand-name">PREMIUM</span>
               </div>
-              <span className="brand-text">PREMIUM</span>
             </div>
           </div>
 
