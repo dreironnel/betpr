@@ -1,44 +1,95 @@
 export default function Footer() {
+  const socialLinks = [
+    { icon: "fab fa-facebook-f", href: "#" },
+    { icon: "fab fa-twitter", href: "#" },
+    { icon: "fab fa-instagram", href: "#" },
+    { icon: "fab fa-youtube", href: "#" },
+    { icon: "fab fa-telegram", href: "#" }
+  ];
+
+  const footerLinks = [
+    {
+      title: "Quick Links",
+      links: [
+        { name: "Sports Betting", href: "#" },
+        { name: "Live Casino", href: "#" },
+        { name: "Promotions", href: "#" },
+        { name: "Help Center", href: "#" }
+      ]
+    },
+    {
+      title: "Sports",
+      links: [
+        { name: "Football", href: "#" },
+        { name: "Basketball", href: "#" },
+        { name: "Tennis", href: "#" },
+        { name: "Hockey", href: "#" }
+      ]
+    },
+    {
+      title: "Support",
+      links: [
+        { name: "Contact Us", href: "#" },
+        { name: "FAQ", href: "#" },
+        { name: "Terms & Conditions", href: "#" },
+        { name: "Privacy Policy", href: "#" }
+      ]
+    }
+  ];
+
   return (
-    <footer className="bg-gray-900 text-white py-8 mt-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          <div>
-            <h3 className="text-lg font-bold mb-4">MSport</h3>
-            <p className="text-gray-400 text-sm">
-              Licensed by Lagos State Lotteries and Gaming Authority (LSLGA) under License No. LSLGA/OP/OSB/MS181233.
+    <footer className="footer">
+      <div className="container">
+        <div className="footer-content">
+          <div className="footer-brand">
+            <div className="footer-logo">
+              <span className="logo-text">MSport</span>
+            </div>
+            <p className="footer-description">
+              The most trusted sports betting platform with secure and reliable 
+              services for millions of customers worldwide.
             </p>
+            <div className="social-links">
+              {socialLinks.map((social, index) => (
+                <a key={index} href={social.href} className="social-link">
+                  <i className={social.icon}></i>
+                </a>
+              ))}
+            </div>
           </div>
-          <div>
-            <h4 className="font-semibold mb-3">Sports</h4>
-            <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white">Football</a></li>
-              <li><a href="#" className="hover:text-white">Basketball</a></li>
-              <li><a href="#" className="hover:text-white">Tennis</a></li>
-              <li><a href="#" className="hover:text-white">Live Betting</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 className="font-semibold mb-3">Casino</h4>
-            <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white">Slots</a></li>
-              <li><a href="#" className="hover:text-white">Live Casino</a></li>
-              <li><a href="#" className="hover:text-white">Poker</a></li>
-              <li><a href="#" className="hover:text-white">Roulette</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 className="font-semibold mb-3">Support</h4>
-            <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white">Help Center</a></li>
-              <li><a href="#" className="hover:text-white">Contact Us</a></li>
-              <li><a href="#" className="hover:text-white">Responsible Gaming</a></li>
-              <li><a href="#" className="hover:text-white">Terms & Conditions</a></li>
-            </ul>
+
+          <div className="footer-links">
+            {footerLinks.map((section, index) => (
+              <div key={index} className="link-section">
+                <h4 className="section-title">{section.title}</h4>
+                <ul className="link-list">
+                  {section.links.map((link, linkIndex) => (
+                    <li key={linkIndex}>
+                      <a href={link.href} className="footer-link">
+                        {link.name}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </div>
-        <div className="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-400">
-          <p>&copy; 2024 MSport Nigeria. All rights reserved. | 18+ | Play Responsibly</p>
+
+        <div className="footer-bottom">
+          <div className="payment-methods">
+            <span className="payment-label">We accept:</span>
+            <div className="payment-icons">
+              <i className="fab fa-cc-visa"></i>
+              <i className="fab fa-cc-mastercard"></i>
+              <i className="fab fa-cc-paypal"></i>
+              <i className="fab fa-bitcoin"></i>
+            </div>
+          </div>
+          <div className="copyright">
+            <p>&copy; 2024 MSport. All rights reserved.</p>
+            <p className="license-info">Licensed and regulated betting operator</p>
+          </div>
         </div>
       </div>
     </footer>
