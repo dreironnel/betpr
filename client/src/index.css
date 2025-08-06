@@ -133,6 +133,9 @@
 
 body {
   font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0a0e27 0%, #1a1d47 30%, #2d1b69 60%, #d63384 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 
 /* Custom animations */
@@ -179,12 +182,13 @@ body {
 
 /* Peredion Header - Professional Sports Betting Layout */
 .peredion-header {
-  background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%);
+  background: linear-gradient(135deg, rgba(10, 14, 39, 0.95) 0%, rgba(26, 29, 71, 0.95) 100%);
+  backdrop-filter: blur(15px);
   box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
   position: sticky;
   top: 0;
   z-index: 1000;
-  border-bottom: 1px solid rgba(231, 76, 60, 0.2);
+  border-bottom: 1px solid rgba(255, 107, 107, 0.2);
 }
 
 .header-wrapper {
@@ -579,160 +583,14 @@ body {
   }
 }
 
-/* Hero Banner Styles */
-.hero-banner {
+/* Peredion Hero Banner Styles */
+.peredion-hero {
   position: relative;
-  min-height: 600px;
-  background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%);
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0e27 0%, #1a1d47 30%, #2d1b69 60%, #d63384 100%);
   overflow: hidden;
-}
-
-.hero-wrapper {
-  position: relative;
-  z-index: 2;
-}
-
-.hero-container {
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 80px 30px;
-}
-
-.hero-content {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 60px;
-  align-items: center;
-}
-
-.hero-text {
-  color: white;
-}
-
-.hero-subtitle {
-  color: #e74c3c;
-  font-size: 14px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-bottom: 20px;
-  display: block;
-}
-
-.hero-title {
-  font-size: 48px;
-  font-weight: 900;
-  line-height: 1.2;
-  margin-bottom: 40px;
-}
-
-.hero-highlight {
-  color: #e74c3c;
-}
-
-.hero-buttons {
-  display: flex;
-  gap: 20px;
-}
-
-.btn-bet-now {
-  background: linear-gradient(45deg, #e74c3c, #c0392b);
-  color: white;
-  padding: 15px 30px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  border: none;
-  border-radius: 8px;
-  transition: all 0.3s ease;
-}
-
-.btn-bet-now:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(231, 76, 60, 0.4);
-}
-
-.btn-explore {
-  background: transparent;
-  color: white;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  padding: 13px 28px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  border-radius: 8px;
-  transition: all 0.3s ease;
-}
-
-.btn-explore:hover {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.5);
-}
-
-.hero-image {
-  position: relative;
-  height: 400px;
   display: flex;
   align-items: center;
-  justify-content: center;
-}
-
-.hero-player {
-  position: relative;
-  width: 300px;
-  height: 300px;
-}
-
-.player-silhouette {
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(45deg, #e74c3c, #c0392b);
-  border-radius: 50%;
-  opacity: 0.8;
-}
-
-.hero-shapes {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-}
-
-.shape {
-  position: absolute;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 50%;
-  animation: float 6s ease-in-out infinite;
-}
-
-.shape-1 {
-  width: 60px;
-  height: 60px;
-  top: 20%;
-  left: -10%;
-  animation-delay: 0s;
-}
-
-.shape-2 {
-  width: 40px;
-  height: 40px;
-  top: 60%;
-  right: -5%;
-  animation-delay: 2s;
-}
-
-.shape-3 {
-  width: 30px;
-  height: 30px;
-  bottom: 10%;
-  left: 20%;
-  animation-delay: 4s;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-20px); }
 }
 
 .hero-background {
@@ -744,24 +602,547 @@ body {
   z-index: 1;
 }
 
-.bg-gradient {
+.bg-gradient-overlay {
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
   bottom: 0;
-  background: radial-gradient(circle at 30% 50%, rgba(231, 76, 60, 0.1) 0%, transparent 50%);
+  background: radial-gradient(ellipse at center right, rgba(255, 107, 107, 0.3) 0%, transparent 70%);
 }
 
-.bg-pattern {
+.bg-pattern-overlay {
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
   bottom: 0;
-  opacity: 0.03;
-  background-image: radial-gradient(circle, white 1px, transparent 1px);
-  background-size: 50px 50px;
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 60px 60px, 40px 40px;
+  opacity: 0.4;
+}
+
+.geometric-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+}
+
+.shape-circle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.1;
+}
+
+.shape-1 {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+  top: 10%;
+  right: 20%;
+  animation: float 8s ease-in-out infinite;
+}
+
+.shape-2 {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(45deg, #4ecdc4, #45b7d1);
+  bottom: 20%;
+  left: 10%;
+  animation: float 6s ease-in-out infinite reverse;
+}
+
+.shape-triangle {
+  position: absolute;
+  top: 30%;
+  left: 15%;
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 52px solid rgba(255, 107, 107, 0.1);
+  animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.floating-lines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.line {
+  position: absolute;
+  background: linear-gradient(90deg, transparent, rgba(255, 107, 107, 0.3), transparent);
+  height: 1px;
+  animation: slide 4s ease-in-out infinite;
+}
+
+.line-1 {
+  top: 25%;
+  width: 300px;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.line-2 {
+  top: 55%;
+  width: 200px;
+  right: 20%;
+  animation-delay: 1.5s;
+}
+
+.line-3 {
+  top: 75%;
+  width: 250px;
+  left: 30%;
+  animation-delay: 3s;
+}
+
+@keyframes slide {
+  0%, 100% { transform: translateX(-100px); opacity: 0; }
+  50% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+.hero-container {
+  position: relative;
+  z-index: 3;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+  width: 100%;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.hero-text {
+  color: white;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}
+
+.hero-subtitle {
+  font-size: 24px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.peredion-btn-primary {
+  background: linear-gradient(135deg, #ff6b6b, #d63384);
+  color: white;
+  padding: 18px 35px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 50px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.peredion-btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.peredion-btn-primary:hover::before {
+  left: 100%;
+}
+
+.peredion-btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(214, 51, 132, 0.4);
+}
+
+.btn-arrow {
+  transition: transform 0.3s ease;
+}
+
+.peredion-btn-primary:hover .btn-arrow {
+  transform: translateX(3px);
+}
+
+.peredion-btn-play {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.peredion-btn-play:hover {
+  background: rgba(255, 107, 107, 0.2);
+  border-color: rgba(255, 107, 107, 0.4);
+  transform: scale(1.1);
+}
+
+.play-icon {
+  margin-left: 2px;
+}
+
+.hero-graphics {
+  position: relative;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.football-container {
+  position: relative;
+  width: 300px;
+  height: 300px;
+}
+
+.football-3d {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.football-sphere {
+  width: 180px;
+  height: 180px;
+  background: linear-gradient(135deg, #ffffff 0%, #e0e0e0 50%, #ffffff 100%);
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 
+    0 0 50px rgba(255, 107, 107, 0.3),
+    inset -10px -10px 20px rgba(0, 0, 0, 0.1),
+    inset 10px 10px 20px rgba(255, 255, 255, 0.3);
+  animation: footballSpin 10s linear infinite;
+}
+
+.football-pattern {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  height: 60%;
+  background: 
+    radial-gradient(circle at 30% 30%, #000 8px, transparent 8px),
+    radial-gradient(circle at 70% 30%, #000 8px, transparent 8px),
+    radial-gradient(circle at 30% 70%, #000 8px, transparent 8px),
+    radial-gradient(circle at 70% 70%, #000 8px, transparent 8px),
+    radial-gradient(circle at 50% 50%, #000 12px, transparent 12px);
+  background-size: 40px 40px, 40px 40px, 40px 40px, 40px 40px, 60px 60px;
+  border-radius: 50%;
+}
+
+@keyframes footballSpin {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+
+.football-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgba(255, 107, 107, 0.3) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.7; }
+  50% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+}
+
+.dynamic-rings {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid;
+  border-color: transparent transparent rgba(255, 107, 107, 0.4) transparent;
+  animation: ringRotate 3s linear infinite;
+}
+
+.ring-1 {
+  width: 250px;
+  height: 250px;
+  top: -125px;
+  left: -125px;
+  animation-duration: 4s;
+}
+
+.ring-2 {
+  width: 300px;
+  height: 300px;
+  top: -150px;
+  left: -150px;
+  animation-duration: 6s;
+  animation-direction: reverse;
+}
+
+.ring-3 {
+  width: 350px;
+  height: 350px;
+  top: -175px;
+  left: -175px;
+  animation-duration: 8s;
+}
+
+@keyframes ringRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.streaming-widget {
+  position: absolute;
+  bottom: -20px;
+  left: -50px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.widget-container {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 8px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 120px;
+}
+
+.widget-header {
+  display: flex;
+  justify-content: flex-start;
+  padding: 4px 8px;
+}
+
+.widget-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.control-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.control-dot.red {
+  background: #ff5f56;
+}
+
+.control-dot.yellow {
+  background: #ffbd2e;
+}
+
+.control-dot.green {
+  background: #27ca3f;
+}
+
+.widget-screen {
+  height: 60px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 6px;
+  margin-top: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stream-preview {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  animation: streamPulse 2s ease-in-out infinite;
+}
+
+@keyframes streamPulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.2); }
+}
+
+.stream-text {
+  display: flex;
+  flex-direction: column;
+  color: #ffd93d;
+}
+
+.stream-title {
+  font-size: 18px;
+  font-weight: 600;
+  font-style: italic;
+  font-family: 'Brush Script MT', cursive;
+}
+
+.stream-subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  font-style: italic;
+  font-family: 'Brush Script MT', cursive;
+  opacity: 0.8;
+}
+
+.betslip-indicator {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 100;
+}
+
+.betslip-tab {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  padding: 12px 20px;
+  border-radius: 25px 25px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.betslip-tab:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-2px);
+}
+
+.bet-count {
+  background: #d63384;
+  color: white;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    text-align: center;
+  }
+  
+  .hero-title {
+    font-size: 48px;
+  }
+  
+  .hero-subtitle {
+    font-size: 20px;
+  }
+  
+  .football-container {
+    width: 250px;
+    height: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .peredion-hero {
+    min-height: 100vh;
+    padding: 20px 0;
+  }
+  
+  .hero-title {
+    font-size: 36px;
+    margin-bottom: 15px;
+  }
+  
+  .hero-subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .peredion-btn-primary {
+    padding: 15px 25px;
+  }
+  
+  .streaming-widget {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    margin-top: 30px;
+    justify-content: center;
+  }
 }
 
 /* Sports Tabs Styles */
