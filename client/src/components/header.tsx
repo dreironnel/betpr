@@ -28,8 +28,8 @@ export default function Header() {
 
   return (
     <header className="peredion-header">
-      <div className="container mx-auto px-4">
-        <div className="header-content">
+      <div className="header-wrapper">
+        <div className="header-container">
           {/* Left Section - User Info */}
           <div className="header-left">
             <div className="user-item">
@@ -47,56 +47,56 @@ export default function Header() {
           </div>
 
           {/* Center Section - Logo */}
-          <div className="header-center">
-            <div className="logo-container">
-              <div className="logo-shape">
-                <div className="logo-gem">
-                  <i className="fas fa-gem"></i>
-                </div>
+          <div className="header-logo">
+            <div className="logo-wrapper">
+              <div className="logo-diamond">
+                <i className="fas fa-gem"></i>
               </div>
-              <span className="logo-text">PREMIUM</span>
+              <span className="brand-text">PREMIUM</span>
             </div>
           </div>
 
-          {/* Navigation Menu */}
-          <nav className="header-nav">
-            <a href="#" className="nav-item active">
-              <span>HOME</span>
-              <i className="fas fa-chevron-down"></i>
-            </a>
-            <a href="#" className="nav-item">ABOUT US</a>
-            <a href="#" className="nav-item">
-              <span>ALL BETS</span>
-              <i className="fas fa-chevron-down"></i>
-            </a>
-            <a href="#" className="nav-item">CONTACT US</a>
-            <a href="#" className="nav-item">
-              <span>PAGES</span>
-              <i className="fas fa-chevron-down"></i>
-            </a>
-            <a href="#" className="nav-item">FAQ</a>
-            <a href="#" className="nav-item">
-              <span>DASHBOARD</span>
-              <i className="fas fa-chevron-down"></i>
-            </a>
-          </nav>
-
           {/* Right Section - Date, Time & Dark Mode */}
           <div className="header-right">
-            <div className="datetime-section">
-              <div className="date-item">
+            <div className="datetime-wrapper">
+              <div className="date-display">
                 <i className="fas fa-calendar"></i>
                 <span>{currentDate}</span>
               </div>
-              <div className="time-item">
+              <div className="time-display">
                 <i className="fas fa-clock"></i>
                 <span>{currentTime}</span>
               </div>
             </div>
-            <button className="dark-mode-toggle">
+            <button className="dark-mode-btn">
               DARK MODE
             </button>
           </div>
+        </div>
+
+        {/* Navigation Bar - Second Row */}
+        <div className="nav-container">
+          <nav className="main-nav">
+            <a href="#" className="nav-link active">
+              <span>HOME</span>
+              <i className="fas fa-chevron-down"></i>
+            </a>
+            <a href="#" className="nav-link">ABOUT US</a>
+            <a href="#" className="nav-link">
+              <span>ALL BETS</span>
+              <i className="fas fa-chevron-down"></i>
+            </a>
+            <a href="#" className="nav-link">CONTACT US</a>
+            <a href="#" className="nav-link">
+              <span>PAGES</span>
+              <i className="fas fa-chevron-down"></i>
+            </a>
+            <a href="#" className="nav-link">FAQ</a>
+            <a href="#" className="nav-link">
+              <span>DASHBOARD</span>
+              <i className="fas fa-chevron-down"></i>
+            </a>
+          </nav>
         </div>
       </div>
     </header>
