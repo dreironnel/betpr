@@ -46,17 +46,8 @@ export default function Header() {
             </div>
           </div>
 
-          {/* Center Section - Logo */}
-          <div className="header-logo">
-            <div className="premium-banner">
-              <div className="banner-content">
-                <div className="logo-icon">
-                  <i className="fas fa-gem"></i>
-                </div>
-                <span className="brand-name">PREMIUM</span>
-              </div>
-            </div>
-          </div>
+          {/* Center Section - Empty for now, logo will be in nav */}
+          <div className="header-logo"></div>
 
           {/* Right Section - Date, Time & Dark Mode */}
           <div className="header-right">
@@ -89,6 +80,19 @@ export default function Header() {
               <i className="fas fa-chevron-down"></i>
             </a>
             <a href="#" className="nav-link">CONTACT US</a>
+            
+            {/* Premium Shield Logo in Navigation */}
+            <div className="nav-logo-shield">
+              <div className="shield-banner">
+                <div className="shield-content">
+                  <div className="shield-icon">
+                    <i className="fas fa-gem"></i>
+                  </div>
+                  <span className="shield-text">PREMIUM</span>
+                </div>
+              </div>
+            </div>
+            
             <a href="#" className="nav-link">
               <span>PAGES</span>
               <i className="fas fa-chevron-down"></i>
