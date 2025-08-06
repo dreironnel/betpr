@@ -80,19 +80,6 @@ export default function Header() {
               <i className="fas fa-chevron-down"></i>
             </a>
             <a href="#" className="nav-link">CONTACT US</a>
-            
-            {/* Premium Shield Logo in Navigation */}
-            <div className="nav-logo-shield">
-              <div className="shield-banner">
-                <div className="shield-content">
-                  <div className="shield-icon">
-                    <i className="fas fa-gem"></i>
-                  </div>
-                  <span className="shield-text">PREMIUM</span>
-                </div>
-              </div>
-            </div>
-            
             <a href="#" className="nav-link">
               <span>PAGES</span>
               <i className="fas fa-chevron-down"></i>
@@ -103,6 +90,18 @@ export default function Header() {
               <i className="fas fa-chevron-down"></i>
             </a>
           </nav>
+          
+          {/* Premium Shield Logo - Sticking out below header */}
+          <div className="nav-logo-shield">
+            <div className="shield-banner">
+              <div className="shield-content">
+                <div className="shield-icon">
+                  <i className="fas fa-gem"></i>
+                </div>
+                <span className="shield-text">PREMIUM</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </header>
